@@ -1,0 +1,10 @@
+python
+java
+HTML
+cSS
+kotlin
+docker
+api
+sql
+Javascript
+aWS
